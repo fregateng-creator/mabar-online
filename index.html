@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Server Mabar Online</title>
+  <style>
+    body {
+      margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      font-family: "Segoe UI", system-ui, sans-serif; color: #eef0ff;
+      background: radial-gradient(1200px 800px at 20% -10%, #1b1f45, transparent),
+                  linear-gradient(160deg, #0f1226, #070913);
+      text-align: center; padding: 20px;
+    }
+    .kartu {
+      background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12);
+      border-radius: 16px; padding: 36px 30px; max-width: 480px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.35);
+    }
+    h1 { margin: 0 0 8px; font-size: 1.6rem; }
+    p { color: #a6abd4; margin: 8px 0 22px; line-height: 1.5; }
+    a.tombol {
+      display: inline-block; padding: 13px 22px; border-radius: 10px; text-decoration: none;
+      font-weight: 700; color: #fff; background: linear-gradient(90deg, #6c7bff, #4f5ef0);
+    }
+    code { background: rgba(0,0,0,.3); padding: 2px 8px; border-radius: 6px; color: #ffd166; }
+  </style>
+</head>
+<body>
+  <div class="kartu">
+    <h1>🎮 Server Mabar Online Aktif</h1>
+    <p>
+      Library mabar privat berbasis jaringan lokal (LAN) — JS murni tanpa dependency.<br>
+      Bagikan alamat halaman ini ke teman-teman di WiFi/jaringan lokal yang sama.
+    </p>
+    <a class="tombol" href="game-gunting-batu-kertas/index.html">✊ Main Gunting Batu Kertas ✌️</a>
+    <p style="margin-top:22px; font-size:.85rem;">
+      Jalankan server: <code>node mabar-server.js</code> · Ganti port: <code>PORT=8080 node mabar-server.js</code>
+    </p>
+  </div>
+</body>
+</html>
